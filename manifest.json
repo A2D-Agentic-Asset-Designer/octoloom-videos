@@ -1,5 +1,55 @@
 {
  "videos": {
+  "chat-traces-tracer": {
+   "dir": "feat",
+   "dur": 192.6,
+   "mb": 6.5
+  },
+  "coverage-map": {
+   "dir": "feat",
+   "dur": 191.0,
+   "mb": 7.3
+  },
+  "exchange": {
+   "dir": "feat",
+   "dur": 192.4,
+   "mb": 6.4
+  },
+  "explain": {
+   "dir": "feat",
+   "dur": 190.5,
+   "mb": 7.6
+  },
+  "exploratory": {
+   "dir": "feat",
+   "dur": 187.6,
+   "mb": 5.3
+  },
+  "governance": {
+   "dir": "feat",
+   "dur": 211.8,
+   "mb": 8.0
+  },
+  "pitch": {
+   "dir": "feat",
+   "dur": 200.8,
+   "mb": 13.2
+  },
+  "prob-vs-det": {
+   "dir": "feat",
+   "dur": 193.0,
+   "mb": 7.0
+  },
+  "sidebar": {
+   "dir": "feat",
+   "dur": 201.4,
+   "mb": 5.3
+  },
+  "templates": {
+   "dir": "feat",
+   "dur": 203.8,
+   "mb": 7.8
+  },
   "tut-v1-it-helpdesk": {
    "dur": 575.3,
    "mb": 11.5
