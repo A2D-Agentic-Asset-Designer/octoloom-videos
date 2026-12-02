@@ -54,6 +54,10 @@
    "dur": 599.5,
    "mb": 11.9
   },
+  "tut-v1-employee-onboarding": {
+   "dur": 588.2,
+   "mb": 12.2
+  },
   "tut-v1-hr-leave": {
    "dur": 513.2,
    "mb": 10.6
@@ -107,16 +111,16 @@
    "mb": 29.4
   },
   "tut-v2-incident-response-secured": {
-   "dur": 1365.4,
-   "mb": 30.0
+   "dur": 1491.2,
+   "mb": 32.3
   },
   "tut-v2-insurance-claims": {
-   "dur": 907.9,
-   "mb": 18.3
+   "dur": 1005.8,
+   "mb": 20.6
   },
   "tut-v2-insurance-claims-governed": {
-   "dur": 1068.3,
-   "mb": 23.2
+   "dur": 1181.7,
+   "mb": 25.4
   },
   "tut-v2-kyc-onboarding": {
    "dur": 1031.0,
@@ -127,8 +131,8 @@
    "mb": 26.4
   },
   "tut-v2-kyc-onboarding-secured": {
-   "dur": 1159.3,
-   "mb": 25.7
+   "dur": 1245.7,
+   "mb": 27.3
   },
   "tut-v2-loan-origination": {
    "dur": 1252.4,
