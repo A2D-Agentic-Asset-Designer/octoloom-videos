@@ -50,9 +50,29 @@
    "dur": 203.8,
    "mb": 7.8
   },
+  "tut-v1-customer-service": {
+   "dur": 599.5,
+   "mb": 11.9
+  },
+  "tut-v1-hr-leave": {
+   "dur": 513.2,
+   "mb": 10.6
+  },
   "tut-v1-it-helpdesk": {
    "dur": 652.3,
    "mb": 13.1
+  },
+  "tut-v1-patient-intake": {
+   "dur": 528.3,
+   "mb": 10.9
+  },
+  "tut-v1-procurement": {
+   "dur": 676.0,
+   "mb": 13.6
+  },
+  "tut-v1-travel-expense": {
+   "dur": 831.2,
+   "mb": 17.4
   },
   "tut-v2-campaign-studio": {
    "dur": 840.0,
