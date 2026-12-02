@@ -103,8 +103,8 @@
    "mb": 22.3
   },
   "tut-v2-incident-response-governed": {
-   "dur": 1256.5,
-   "mb": 27.4
+   "dur": 1388.1,
+   "mb": 29.4
   },
   "tut-v2-incident-response-secured": {
    "dur": 1365.4,
@@ -119,12 +119,12 @@
    "mb": 23.2
   },
   "tut-v2-kyc-onboarding": {
-   "dur": 924.2,
-   "mb": 19.6
+   "dur": 1031.0,
+   "mb": 21.4
   },
   "tut-v2-kyc-onboarding-governed": {
-   "dur": 1078.7,
-   "mb": 24.0
+   "dur": 1200.8,
+   "mb": 26.4
   },
   "tut-v2-kyc-onboarding-secured": {
    "dur": 1159.3,
@@ -147,16 +147,16 @@
    "mb": 19.6
   },
   "tut-v2-supply-chain": {
-   "dur": 1033.9,
-   "mb": 21.6
+   "dur": 1168.5,
+   "mb": 24.0
   },
   "tut-v2-supply-chain-governed": {
    "dur": 1245.9,
    "mb": 27.1
   },
   "tut-v2-supply-chain-secured": {
-   "dur": 1346.2,
-   "mb": 29.8
+   "dur": 1450.0,
+   "mb": 31.5
   },
   "tut-v2-utility-outage": {
    "dur": 1042.6,
