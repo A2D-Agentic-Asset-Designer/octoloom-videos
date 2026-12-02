@@ -75,24 +75,24 @@
    "mb": 17.4
   },
   "tut-v2-campaign-studio": {
-   "dur": 840.0,
-   "mb": 17.2
+   "dur": 943.7,
+   "mb": 19.0
   },
   "tut-v2-campaign-studio-governed": {
-   "dur": 1045.3,
-   "mb": 22.7
+   "dur": 1139.1,
+   "mb": 24.3
   },
   "tut-v2-event-ticketing": {
    "dur": 911.9,
    "mb": 18.7
   },
   "tut-v2-field-service": {
-   "dur": 921.5,
-   "mb": 18.7
+   "dur": 1018.8,
+   "mb": 20.5
   },
   "tut-v2-field-service-governed": {
-   "dur": 1136.6,
-   "mb": 24.6
+   "dur": 1234.9,
+   "mb": 26.5
   },
   "tut-v2-idmc-data-trust": {
    "dur": 980.9,
@@ -131,8 +131,8 @@
    "mb": 25.7
   },
   "tut-v2-loan-origination": {
-   "dur": 1124.0,
-   "mb": 23.5
+   "dur": 1252.4,
+   "mb": 26.2
   },
   "tut-v2-loan-origination-governed": {
    "dur": 1336.7,
