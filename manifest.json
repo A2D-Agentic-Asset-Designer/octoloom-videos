@@ -51,8 +51,8 @@
    "mb": 7.8
   },
   "tut-v1-it-helpdesk": {
-   "dur": 575.3,
-   "mb": 11.5
+   "dur": 652.3,
+   "mb": 13.1
   },
   "tut-v2-campaign-studio": {
    "dur": 840.0,
@@ -63,8 +63,8 @@
    "mb": 22.7
   },
   "tut-v2-event-ticketing": {
-   "dur": 973.5,
-   "mb": 18.2
+   "dur": 911.9,
+   "mb": 18.7
   },
   "tut-v2-field-service": {
    "dur": 921.5,
@@ -119,12 +119,12 @@
    "mb": 29.9
   },
   "tut-v2-retail-returns": {
-   "dur": 703.5,
-   "mb": 14.9
+   "dur": 804.2,
+   "mb": 16.9
   },
   "tut-v2-retail-returns-governed": {
-   "dur": 800.0,
-   "mb": 17.7
+   "dur": 889.0,
+   "mb": 19.6
   },
   "tut-v2-supply-chain": {
    "dur": 1033.9,
@@ -139,8 +139,8 @@
    "mb": 29.8
   },
   "tut-v2-utility-outage": {
-   "dur": 987.8,
-   "mb": 19.8
+   "dur": 1042.6,
+   "mb": 21.6
   },
   "tut-v2-warranty-repair": {
    "dur": 892.0,
