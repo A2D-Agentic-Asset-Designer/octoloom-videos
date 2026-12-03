@@ -72,6 +72,14 @@
    "dur": 588.2,
    "mb": 12.2
   },
+  "tut-v1-employee-onboarding-governed": {
+   "dur": 728.4,
+   "mb": 16.4
+  },
+  "tut-v1-fleet-maintenance": {
+   "dur": 654.2,
+   "mb": 13.1
+  },
   "tut-v1-hotel-concierge": {
    "dur": 541.8,
    "mb": 10.6
@@ -83,6 +91,10 @@
   "tut-v1-hr-leave-secured": {
    "dur": 638.0,
    "mb": 13.4
+  },
+  "tut-v1-idmc-customer-steward": {
+   "dur": 607.2,
+   "mb": 12.7
   },
   "tut-v1-it-helpdesk": {
    "dur": 652.3,
@@ -100,6 +112,10 @@
    "dur": 528.3,
    "mb": 10.9
   },
+  "tut-v1-patient-intake-governed": {
+   "dur": 638.6,
+   "mb": 14.1
+  },
   "tut-v1-procurement": {
    "dur": 676.0,
    "mb": 13.6
@@ -107,6 +123,10 @@
   "tut-v1-travel-expense": {
    "dur": 831.2,
    "mb": 17.4
+  },
+  "tut-v1-travel-expense-governed": {
+   "dur": 1071.1,
+   "mb": 24.8
   },
   "tut-v2-campaign-studio": {
    "dur": 943.7,
