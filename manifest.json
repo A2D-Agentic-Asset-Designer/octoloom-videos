@@ -103,8 +103,8 @@
    "mb": 20.3
   },
   "tut-v2-incident-response": {
-   "dur": 1079.9,
-   "mb": 22.3
+   "dur": 1202.9,
+   "mb": 24.8
   },
   "tut-v2-incident-response-governed": {
    "dur": 1388.1,
@@ -139,8 +139,8 @@
    "mb": 26.2
   },
   "tut-v2-loan-origination-governed": {
-   "dur": 1336.7,
-   "mb": 29.9
+   "dur": 1460.8,
+   "mb": 32.1
   },
   "tut-v2-retail-returns": {
    "dur": 804.2,
