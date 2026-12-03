@@ -54,6 +54,10 @@
    "dur": 599.5,
    "mb": 11.9
   },
+  "tut-v1-customer-service-governed": {
+   "dur": 737.6,
+   "mb": 16.1
+  },
   "tut-v1-employee-onboarding": {
    "dur": 588.2,
    "mb": 12.2
@@ -66,6 +70,10 @@
    "dur": 513.2,
    "mb": 10.6
   },
+  "tut-v1-hr-leave-secured": {
+   "dur": 638.0,
+   "mb": 13.4
+  },
   "tut-v1-it-helpdesk": {
    "dur": 652.3,
    "mb": 13.1
@@ -73,6 +81,10 @@
   "tut-v1-it-helpdesk-governed": {
    "dur": 983.6,
    "mb": 18.3
+  },
+  "tut-v1-library-services": {
+   "dur": 593.0,
+   "mb": 12.2
   },
   "tut-v1-patient-intake": {
    "dur": 528.3,
